@@ -1,0 +1,7 @@
+-- CreateTable
+CREATE TABLE "analyses" (
+    "id" INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+    "script" TEXT NOT NULL,
+    "markdown" TEXT NOT NULL,
+    "createdAt" DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
